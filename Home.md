@@ -15,5 +15,5 @@ Como farmacêutico quero poder avaliar uma receita enviada pelo usuário para po
 ### [US.5 - Envio de notificações (Generalizadas)](https://github.com/gabrielguim/pharmaweb/wiki/US.5---Envio-de-notificações-(Generalizadas))
 Como sistema quero poder enviar notificações push para todos os farmacêuticos para deixá-los informados sobre alguma operação a ser realizada
 
-### [US.6 - Envio de notificações (Especializadas)](https://github.com/gabrielguim/pharmaweb/wiki/US.5---Envio-de-notificações-(Especializadas))
+### [US.6 - Envio de notificações (Especializadas)](https://github.com/gabrielguim/pharmaweb/wiki/US.6---Envio-de-Notifica%C3%A7%C3%B5es-(Especializadas))
 Como sistema quero poder enviar notificações push para dispositivos específicos (seja usuário ou farmaceutico) para permitir a troca de informações direcionadas
