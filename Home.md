@@ -1,6 +1,6 @@
 # Backlog 
 
-### US.1 - Busca de produtos
+### [US.1 - Busca de produtos](https://github.com/gabrielguim/pharmaweb/wiki/US.1---Busca-de-produtos)
 Como usuário quero poder buscar produtos na loja por vários critérios (nome, código, departamentos, categorias)
 
 ### US.2 - Pedido de produtos
